@@ -1,0 +1,63 @@
+/* Center the form */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff0f5; /* light flower pink */
+}
+
+/* Box styling */
+.auth-box {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+.auth-box h2 {
+  margin-bottom: 20px;
+  color: #9a64bd;
+}
+
+/* Inputs */
+.auth-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* Button */
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background:  #9a64bd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-box button:hover {
+  background: #9a64bd;
+}
+
+/* Bottom text */
+.auth-text {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-text span {
+  color:  #9a64bd;
+  cursor: pointer;
+  font-weight: bold;
+}
+ 

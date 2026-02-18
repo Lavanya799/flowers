@@ -1,0 +1,48 @@
+.home_container {
+  height: 100vh;
+  background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)
+    ),
+    url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.home_container h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.home_container h1 i {
+  color: #ffb6c1; /* soft pink */
+}
+
+.home_container p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  line-height: 1.6;
+}
+button{
+  margin-top: 20px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #cb7cdb; /* hot pink */
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
